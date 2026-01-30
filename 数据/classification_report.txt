@@ -1,0 +1,148 @@
+CLIP-LoRA FER Model - Detailed Classification Report
+============================================================
+
+              precision    recall  f1-score   support
+
+    Surprise     0.9174    0.9119    0.9146       329
+        Fear     0.7164    0.6486    0.6809        74
+     Disgust     0.8699    0.7937    0.8301       160
+   Happiness     0.9770    0.9696    0.9733      1185
+     Sadness     0.9006    0.9289    0.9145       478
+       Anger     0.9051    0.8827    0.8938       162
+     Neutral     0.9030    0.9309    0.9167       680
+
+    accuracy                         0.9270      3068
+   macro avg     0.8842    0.8666    0.8748      3068
+weighted avg     0.9267    0.9270    0.9266      3068
+
+
+Confusion Matrix:
+[[ 300    8    1    1    4    4   11]
+ [  13   48    1    4    5    3    0]
+ [   0    2  127    4   10    6   11]
+ [   4    2    3 1149    4    0   23]
+ [   2    2    1    7  444    2   20]
+ [   1    5    6    3    1  143    3]
+ [   7    0    7    8   25    0  633]]
+fer_env) root@autodl-container-bc584abc13-e475d2da:~/autodl-tmp/验证# python advanced_visualization.py
+
+============================================================
+🚀 CLIP-LoRA 高级可视化工具
+============================================================
+Device: cuda
+Output Directory: /root/autodl-tmp/验证/visualizations
+
+📂 Loading data...
+   Test samples: 3068
+
+🔧 Loading model...
+   ✅ Weights loaded from: /root/autodl-tmp/验证/best_model_clip_peft_step1_tuned.pth
+
+============================================================
+📊 正在生成详细分类报告...
+============================================================
+评估中: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 96/96 [00:19<00:00,  4.80it/s]
+
+============================================================
+📋 Classification Report:
+============================================================
+              precision    recall  f1-score   support
+
+    Surprise     0.9174    0.9119    0.9146       329
+        Fear     0.7164    0.6486    0.6809        74
+     Disgust     0.8699    0.7937    0.8301       160
+   Happiness     0.9770    0.9696    0.9733      1185
+     Sadness     0.9006    0.9289    0.9145       478
+       Anger     0.9051    0.8827    0.8938       162
+     Neutral     0.9030    0.9309    0.9167       680
+
+    accuracy                         0.9270      3068
+   macro avg     0.8842    0.8666    0.8748      3068
+weighted avg     0.9267    0.9270    0.9266      3068
+
+
+============================================================
+📊 Per-Class Detailed Statistics:
+============================================================
+Class         Samples  Correct     Recall        Top-2 Confuse
+------------------------------------------------------------
+Surprise          329      300     91.19% Neutral(11), Fear(8)
+Fear               74       48     64.86% Surprise(13), Sadness(5)
+Disgust           160      127     79.38% Neutral(11), Sadness(10)
+Happiness        1185     1149     96.96% Neutral(23), Sadness(4)
+Sadness           478      444     92.89% Neutral(20), Happiness(7)
+Anger             162      143     88.27%  Disgust(6), Fear(5)
+Neutral           680      633     93.09% Sadness(25), Happiness(8)
+------------------------------------------------------------
+Total            3068     2844     92.70%
+
+✅ 分类报告已保存至: /root/autodl-tmp/验证/visualizations/classification_report.txt
+
+============================================================
+📊 正在生成增强版混淆矩阵...
+============================================================
+✅ 增强版混淆矩阵已保存至: /root/autodl-tmp/验证/visualizations/enhanced_confusion_matrix.png
+
+============================================================
+📊 正在生成 ROC 曲线与 PR 曲线...
+============================================================
+计算预测概率: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 96/96 [00:19<00:00,  4.81it/s]
+✅ ROC/PR 曲线已保存至: /root/autodl-tmp/验证/visualizations/roc_pr_curves.png
+
+📈 各类别 AUC-ROC 分数:
+   Surprise    : 0.9852
+   Fear        : 0.8397
+   Disgust     : 0.9424
+   Happiness   : 0.9948
+   Sadness     : 0.9886
+   Anger       : 0.9698
+   Neutral     : 0.9806
+   Macro-Avg   : 0.9577
+
+============================================================
+📊 正在生成 t-SNE 特征可视化...
+============================================================
+提取特征:  65%|███████████████████████████████████████████████████████████████████████████████████▉                                              | 62/96 [00:13<00:07,  4.60it/s]
+特征维度: (2000, 1024)
+正在进行 t-SNE 降维 (这可能需要几分钟)...
+[t-SNE] Computing 91 nearest neighbors...
+[t-SNE] Indexed 2000 samples in 0.001s...
+[t-SNE] Computed neighbors for 2000 samples in 0.112s...
+[t-SNE] Computed conditional probabilities for sample 1000 / 2000
+[t-SNE] Computed conditional probabilities for sample 2000 / 2000
+[t-SNE] Mean sigma: 4.027607
+[t-SNE] KL divergence after 250 iterations with early exaggeration: 66.270111
+[t-SNE] KL divergence after 1000 iterations: 1.383091
+✅ t-SNE 可视化已保存至: /root/autodl-tmp/验证/visualizations/tsne_visualization.png
+
+============================================================
+📊 正在生成 注意力可视化...
+============================================================
+✅ 样本可视化已保存至: /root/autodl-tmp/验证/visualizations/sample_visualization.png
+
+============================================================
+⏱️  正在测量推理时间...
+============================================================
+   Batch Size  1: 11.95 ± 0.79 ms | 83.7 img/s | 11.95 ms/img
+   Batch Size  8: 46.98 ± 0.07 ms | 170.3 img/s | 5.87 ms/img
+   Batch Size 16: 86.47 ± 0.31 ms | 185.0 img/s | 5.40 ms/img
+   Batch Size 32: 169.56 ± 0.11 ms | 188.7 img/s | 5.30 ms/img
+   Batch Size 64: 340.08 ± 0.22 ms | 188.2 img/s | 5.31 ms/img
+
+============================================================
+📊 正在生成 准确率-推理时间对比图...
+============================================================
+✅ 准确率-推理时间对比图已保存至: /root/autodl-tmp/验证/visualizations/accuracy_vs_inference.png
+
+============================================================
+🎉 所有可视化已完成!
+============================================================
+
+📁 输出文件列表:
+   - classification_report.txt
+   - enhanced_confusion_matrix.png
+   - roc_pr_curves.png
+   - tsne_visualization.png
+   - sample_visualization.png
+   - accuracy_vs_inference.png
+(fer_env) root@autodl-container-bc584abc13-e475d2da:~/autodl-tmp/验证# 
