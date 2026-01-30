@@ -287,8 +287,9 @@ def main(args):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description='Train FER with CLIP (LoRA + Mixup) on RAF-DB [V3_Tuned_Step1]')
     
-    parser.add_argument('--data_root', type=str, default='shuju/aligned', help='Path to the aligned images folder')
-    parser.add_argument('--label_file', type=str, default='shuju/list_partition_label.txt', help='Path to the list_partition_label.txt file')
+    parser.add_argument('--data_root', type=str, default='/root/autodl-tmp/aligned', help='Path to the aligned images folder')
+    parser.add_argument('--label_file', type=str, default='/root/autodl-tmp/list_patition_label.txt', help='Path to the list_partition_label.txt file')
+
     
     # --- ！！！修改 2: 调整差分 LR 和 WD ！！！ ---
     parser.add_argument('--lr_head', type=float, default=3e-4, help='High LR for the classifier head (已降低)')
