@@ -1,0 +1,8 @@
+,Surprise,Fear,Disgust,Happiness,Sadness,Anger,Neutral
+Surprise,300,8,1,1,4,4,11
+Fear,13,48,1,4,5,3,0
+Disgust,0,2,127,4,10,6,11
+Happiness,4,2,3,1149,4,0,23
+Sadness,2,2,1,7,444,2,20
+Anger,1,5,6,3,1,143,3
+Neutral,7,0,7,8,25,0,633

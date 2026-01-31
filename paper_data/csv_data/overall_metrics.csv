@@ -1,0 +1,16 @@
+Metric,Value,Percentage
+Accuracy,0.927,92.70%
+Balanced Accuracy,0.8666,86.66%
+Precision (Macro),0.8842,88.42%
+Precision (Micro),0.927,92.70%
+Precision (Weighted),0.9267,92.67%
+Recall (Macro),0.8666,86.66%
+Recall (Micro),0.927,92.70%
+Recall (Weighted),0.927,92.70%
+F1-Score (Macro),0.8748,87.48%
+F1-Score (Micro),0.927,92.70%
+F1-Score (Weighted),0.9266,92.66%
+Cohen's Kappa,0.9038,90.38%
+Matthews Corr. Coef. (MCC),0.9039,90.39%
+Macro AUC-ROC,0.9573,95.73%
+Macro Average Precision,0.8958,89.58%

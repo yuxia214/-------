@@ -1,0 +1,277 @@
+{
+  "per_class": [
+    {
+      "Class": "Surprise",
+      "Samples": 329,
+      "Correct": 300,
+      "Precision": 0.9174,
+      "Recall": 0.9119,
+      "F1-Score": 0.9146,
+      "Specificity": 0.9901,
+      "AUC-ROC": 0.9852,
+      "AP": 0.9372,
+      "TP": 300,
+      "FP": 27,
+      "FN": 29,
+      "TN": 2712
+    },
+    {
+      "Class": "Fear",
+      "Samples": 74,
+      "Correct": 48,
+      "Precision": 0.7164,
+      "Recall": 0.6486,
+      "F1-Score": 0.6809,
+      "Specificity": 0.9937,
+      "AUC-ROC": 0.8397,
+      "AP": 0.6637,
+      "TP": 48,
+      "FP": 19,
+      "FN": 26,
+      "TN": 2975
+    },
+    {
+      "Class": "Disgust",
+      "Samples": 160,
+      "Correct": 127,
+      "Precision": 0.8699,
+      "Recall": 0.7938,
+      "F1-Score": 0.8301,
+      "Specificity": 0.9935,
+      "AUC-ROC": 0.9424,
+      "AP": 0.8536,
+      "TP": 127,
+      "FP": 19,
+      "FN": 33,
+      "TN": 2889
+    },
+    {
+      "Class": "Happiness",
+      "Samples": 1185,
+      "Correct": 1149,
+      "Precision": 0.977,
+      "Recall": 0.9696,
+      "F1-Score": 0.9733,
+      "Specificity": 0.9857,
+      "AUC-ROC": 0.9948,
+      "AP": 0.9921,
+      "TP": 1149,
+      "FP": 27,
+      "FN": 36,
+      "TN": 1856
+    },
+    {
+      "Class": "Sadness",
+      "Samples": 478,
+      "Correct": 444,
+      "Precision": 0.9006,
+      "Recall": 0.9289,
+      "F1-Score": 0.9145,
+      "Specificity": 0.9811,
+      "AUC-ROC": 0.9886,
+      "AP": 0.9367,
+      "TP": 444,
+      "FP": 49,
+      "FN": 34,
+      "TN": 2541
+    },
+    {
+      "Class": "Anger",
+      "Samples": 162,
+      "Correct": 143,
+      "Precision": 0.9051,
+      "Recall": 0.8827,
+      "F1-Score": 0.8938,
+      "Specificity": 0.9948,
+      "AUC-ROC": 0.9698,
+      "AP": 0.9401,
+      "TP": 143,
+      "FP": 15,
+      "FN": 19,
+      "TN": 2891
+    },
+    {
+      "Class": "Neutral",
+      "Samples": 680,
+      "Correct": 633,
+      "Precision": 0.903,
+      "Recall": 0.9309,
+      "F1-Score": 0.9167,
+      "Specificity": 0.9715,
+      "AUC-ROC": 0.9806,
+      "AP": 0.9472,
+      "TP": 633,
+      "FP": 68,
+      "FN": 47,
+      "TN": 2320
+    }
+  ],
+  "overall": [
+    {
+      "Metric": "Accuracy",
+      "Value": 0.927,
+      "Percentage": "92.70%"
+    },
+    {
+      "Metric": "Balanced Accuracy",
+      "Value": 0.8666,
+      "Percentage": "86.66%"
+    },
+    {
+      "Metric": "Precision (Macro)",
+      "Value": 0.8842,
+      "Percentage": "88.42%"
+    },
+    {
+      "Metric": "Precision (Micro)",
+      "Value": 0.927,
+      "Percentage": "92.70%"
+    },
+    {
+      "Metric": "Precision (Weighted)",
+      "Value": 0.9267,
+      "Percentage": "92.67%"
+    },
+    {
+      "Metric": "Recall (Macro)",
+      "Value": 0.8666,
+      "Percentage": "86.66%"
+    },
+    {
+      "Metric": "Recall (Micro)",
+      "Value": 0.927,
+      "Percentage": "92.70%"
+    },
+    {
+      "Metric": "Recall (Weighted)",
+      "Value": 0.927,
+      "Percentage": "92.70%"
+    },
+    {
+      "Metric": "F1-Score (Macro)",
+      "Value": 0.8748,
+      "Percentage": "87.48%"
+    },
+    {
+      "Metric": "F1-Score (Micro)",
+      "Value": 0.927,
+      "Percentage": "92.70%"
+    },
+    {
+      "Metric": "F1-Score (Weighted)",
+      "Value": 0.9266,
+      "Percentage": "92.66%"
+    },
+    {
+      "Metric": "Cohen's Kappa",
+      "Value": 0.9038,
+      "Percentage": "90.38%"
+    },
+    {
+      "Metric": "Matthews Corr. Coef. (MCC)",
+      "Value": 0.9039,
+      "Percentage": "90.39%"
+    },
+    {
+      "Metric": "Macro AUC-ROC",
+      "Value": 0.9573,
+      "Percentage": "95.73%"
+    },
+    {
+      "Metric": "Macro Average Precision",
+      "Value": 0.8958,
+      "Percentage": "89.58%"
+    }
+  ],
+  "inference": [
+    {
+      "Batch Size": 1,
+      "Avg Time (ms)": 10.03,
+      "Std Time (ms)": 2.0,
+      "Min Time (ms)": 9.36,
+      "Max Time (ms)": 18.13,
+      "Per Image (ms)": 10.03,
+      "Throughput (img/s)": 99.7
+    },
+    {
+      "Batch Size": 8,
+      "Avg Time (ms)": 48.21,
+      "Std Time (ms)": 0.1,
+      "Min Time (ms)": 48.12,
+      "Max Time (ms)": 48.67,
+      "Per Image (ms)": 6.03,
+      "Throughput (img/s)": 165.9
+    },
+    {
+      "Batch Size": 16,
+      "Avg Time (ms)": 87.97,
+      "Std Time (ms)": 0.38,
+      "Min Time (ms)": 87.69,
+      "Max Time (ms)": 90.48,
+      "Per Image (ms)": 5.5,
+      "Throughput (img/s)": 181.9
+    },
+    {
+      "Batch Size": 32,
+      "Avg Time (ms)": 172.99,
+      "Std Time (ms)": 0.74,
+      "Min Time (ms)": 172.25,
+      "Max Time (ms)": 176.76,
+      "Per Image (ms)": 5.41,
+      "Throughput (img/s)": 185.0
+    },
+    {
+      "Batch Size": 64,
+      "Avg Time (ms)": 347.35,
+      "Std Time (ms)": 0.35,
+      "Min Time (ms)": 346.56,
+      "Max Time (ms)": 348.12,
+      "Per Image (ms)": 5.43,
+      "Throughput (img/s)": 184.3
+    }
+  ],
+  "class_distribution": [
+    {
+      "Class": "Surprise",
+      "Count": 329,
+      "Percentage": 10.72,
+      "Imbalance Ratio": 4.45
+    },
+    {
+      "Class": "Fear",
+      "Count": 74,
+      "Percentage": 2.41,
+      "Imbalance Ratio": 1.0
+    },
+    {
+      "Class": "Disgust",
+      "Count": 160,
+      "Percentage": 5.22,
+      "Imbalance Ratio": 2.16
+    },
+    {
+      "Class": "Happiness",
+      "Count": 1185,
+      "Percentage": 38.62,
+      "Imbalance Ratio": 16.01
+    },
+    {
+      "Class": "Sadness",
+      "Count": 478,
+      "Percentage": 15.58,
+      "Imbalance Ratio": 6.46
+    },
+    {
+      "Class": "Anger",
+      "Count": 162,
+      "Percentage": 5.28,
+      "Imbalance Ratio": 2.19
+    },
+    {
+      "Class": "Neutral",
+      "Count": 680,
+      "Percentage": 22.16,
+      "Imbalance Ratio": 9.19
+    }
+  ]
+}
